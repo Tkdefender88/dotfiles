@@ -27,7 +27,7 @@
 #
 # Default — sibling directory (`~/code/myproject.feature-auth`):
 #
-worktree-path = "{{ repo_path }}/../../../worktrees/{{repo}}/{{ branch | sanitize }}"
+worktree-path = "~/workspace/worktrees/{{repo}}/{{branch | sanitize}}"
 #
 # Inside the repository (`~/code/myproject/.worktrees/feature-auth`):
 #

@@ -40,7 +40,7 @@ alias gpr="gh pr create"
 alias dcu="docker compose up"
 alias dcr="docker compose run --rm"
 alias dc="docker compose"
-alias lg="lazygit"
+alias gs="lazygit"
 
 alias uuid="uuidgen | tr '[:upper:]' '[:lower:]'"
 alias uuidshort="uuidgen | tr -d '-' | tr '[:upper:]' '[:lower:]'"

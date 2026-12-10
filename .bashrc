@@ -31,7 +31,7 @@ fi
 
 bind '"\ef": "tmux-sessionizer\n"'
 
-alias lg="lazygit"
+alias gs="lazygit"
 alias edbash="nvim ~/dotfiles/env/.bashrc"
 alias reload="source ~/.bashrc"
 

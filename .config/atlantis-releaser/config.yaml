@@ -1,0 +1,32 @@
+# atlantis-releaser global configuration
+# Location: ~/.config/atlantis-releaser/config.yaml
+#
+# This file sets default values for all repos. Per-project overrides
+# can be placed in <source-repo>/.atlantis-releaser.yml
+
+# Base directory where your repos are cloned.
+# The CLI searches up to 3 levels deep to find repos by name.
+# Example layouts that work:
+#   ~/workspace/work/user-traits/            (direct child)
+#   ~/workspace/work/user-traits/user-traits/ (nested in project dir)
+workspace: ~/workspace/work
+
+# GitHub organization name, used for constructing compare and commit URLs.
+github_org: onXmaps
+
+# Naming pattern for atlantis repos. {repo} is replaced with the source repo name.
+# Example: source repo "user-traits" -> atlantis repo "atlantis-user-traits"
+atlantis_pattern: "atlantis-{repo}"
+
+# Naming pattern for tfvars files. {env} is replaced with the environment name.
+# Example: env "daily" -> file "onx-daily.tfvars"
+tfvars_pattern: "onx-{env}.tfvars"
+
+# Default branch to release from if not auto-detected or specified.
+default_branch: main
+
+# Default environments to deploy to when --envs is not specified.
+default_envs:
+  - daily
+  - staging
+  - production

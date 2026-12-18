@@ -310,6 +310,7 @@ prefix = "ctrl+b"
 # delivery = "off"
 # delay_seconds = 1
 
+delivery = "herdr"
 [ui.toast.herdr]
 # position = "bottom-right"
 

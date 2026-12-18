@@ -68,7 +68,7 @@ else
 fi
 
 # Point a stable path at the forwarded ssh agent so tmux panes survive reconnects
-if [[ -n $SSH_CONNECTION && -S $SSH_AUTH_SOCK && $SSH_AUTH_SOCK != $HOME/.ssh/ssh_auth_sock ]]; then
+if [[ -n $SSH_CONNECTION && -S $SSH_AUTH_SOCK && ! -L $SSH_AUTH_SOCK ]]; then
  ln -sf "$SSH_AUTH_SOCK" "$HOME/.ssh/ssh_auth_sock"
  export SSH_AUTH_SOCK="$HOME/.ssh/ssh_auth_sock"
 fi
